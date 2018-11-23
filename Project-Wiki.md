@@ -12,7 +12,7 @@
 
 - **BACKEND:** sails has automatic generators for new models and controllers (https://sailsjs.com/documentation/reference/command-line-interface/sails-generate). The model is what specifies what are the attributes of an idea or project and it's restrictions. The controller is what adds information to views. Controllers can either display a view or be the endpoint for an api (respective examples: view-edit-projfile and update-profile).
 
-- **Routes:**the application's routes are located in configs/routes.js, here you have the rest routes for either displaying a page or calling an API. So after creating the controller you add the respective route in this file.
+- **Routes:** the application's routes are located in configs/routes.js, here you have the rest routes for either displaying a page or calling an API. So after creating the controller you add the respective route in this file.
 
 - **FRONTEND:** The idea is that the guys doing frontend, just need to go to the folder views and edit the pages there. They are basically html (with bootstrap already imported, so you can just call the classes). The idea is that the guys doing backend create a basic html page which performs the required actions, for example, the form for creating an idea and the frontend guys just edit afterwards and just work with html and the bootstrap classes to achieve the specified result in the views.
 
